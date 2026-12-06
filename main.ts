@@ -514,7 +514,7 @@ ${personalNoteBlock}`;
       const page = annotation.pageno !== null && this.settings.includeMetadata ? `Page ${annotation.pageno} · ` : "";
 
       block += `---\n\n`;
-      block += `> ${annotation.text.replace(/\n/g, "\n> ")}\n\n`;
+      block += `> [!QUOTE] ${annotation.text.replace(/\n/g, "\n> ")}\n\n`;
 
       if (annotation.note) {
         block += `> [!NOTE] Annotation\n> ${annotation.note}\n\n`;

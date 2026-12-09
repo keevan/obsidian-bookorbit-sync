@@ -422,7 +422,7 @@ bookorbit_url: ${bookUrl}
 last_synced: ${now}
 ${coverProperty}${customProps}---
 
-${coverEmbed}# ${title}
+${coverEmbed}
 *${author}*
 
 [View in BookOrbit](${bookUrl})
@@ -462,7 +462,7 @@ bookorbit_url: ${bookUrl}
 last_synced: ${now}
 ${coverProperty}${customProps}---
 
-${coverEmbed}# ${first.bookTitle}
+${coverEmbed}
 *${author}*
 
 [View in BookOrbit](${bookUrl})
